@@ -1,0 +1,21 @@
+{
+  "name": "soal-test-karyawan",
+  "version": "1.0.0",
+  "description": "Website admin dan client untuk test calon karyawan berbasis Node.js dan MySQL.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "db:init": "node scripts/init-db.js",
+    "db:check": "node scripts/check-db.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5",
+    "pdfkit": "^0.18.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
